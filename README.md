@@ -1,3 +1,8 @@
+## Base Tasks Done!
+# bonus tasks validation, exception , and borrow and return endpoints done!
+# Searching by partial title Not Done
+
+
 # Practical Task: Library Book Tracker API
 
 Starter project for Data Architecture practical task: Build a REST API for managing books in a library using Spring Boot, Spring Data JPA and an H2 database.
