@@ -1,26 +1,11 @@
-## Base Tasks Done!
-# bonus tasks validation, exception , and borrow and return endpoints done!
-# Searching by partial title Not Done
+## What is Done
+Extended M8 project
+
+Security has been implemented with three roles: USER, ADMIN, and SUPER_ADMIN, each with different access levels ( same access for Admins) 
 
 
-# Practical Task: Library Book Tracker API
+The API was tested using Bruno. A simple index.html page was also created with GET, POST, PUT, and DELETE buttons for testing permissions in the browser.
 
-Starter project for Data Architecture practical task: Build a REST API for managing books in a library using Spring Boot, Spring Data JPA and an H2 database.
+Port is http://localhost:3600
 
-## Task
-Complete all of the 'TODO' portions of the code. The finished application should compile and all of the controller endpoints should be functional.
 
-## Behavioural Requirements
-- Books can be created
-- All books can be retrieved
-- A single book can be retrieved by ID
-- Books can be deleted
-- Books can be filtered and searched by their fields.
-- Controller delegates to Service, which delegates to Repository
-- DTOs are used for requests and responses
-
-## Stretch goals
-- Request validation
-- Custom exception handling
-- Searching by partial title
-- Add 'borrow' and 'return' endpoints along with the new 'borrowedStatus' field to the Book entity

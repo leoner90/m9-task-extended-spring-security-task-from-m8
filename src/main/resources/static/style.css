@@ -1,0 +1,18 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1920px;
+    margin: 40px auto;
+}
+
+button {
+    padding: 10px 16px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+pre {
+    background: #eeeeee;
+    padding: 15px;
+    min-height: 120px;
+    white-space: pre-wrap;
+}

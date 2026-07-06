@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Book Security Test</title>
+    <link rel="icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/style.css">
+    <script src="/mainScript.js" defer></script>
+</head>
+
+<body>
+
+<h1>Book API Security Test</h1>
+<h4><i>Bruno Was Tested As Well!!!!!!!!! this is Just to check how to allow certain pages)</i></h4>
+<h4><i>Also, you can't log out as there is no session, so use private browser if you end up on this page :)</i></h4>
+<p id="currentUser"></p>
+
+<button onclick="sendRequest('GET', '/api/books')"> GET books </button>
+<button onclick="sendRequest('POST', '/api/books')"> POST book </button>
+<button onclick="sendRequest('PUT', '/api/books/1')"> PUT - Change book 1 </button>
+<button onclick="sendRequest('DELETE', '/api/books/1')"> DELETE book 1 </button>
+<pre id="resultInfoBlog">No request sent yet.</pre>
+
+</body>
+</html>
