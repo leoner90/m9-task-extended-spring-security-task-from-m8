@@ -7,11 +7,11 @@ import lombok.Getter;
 @AllArgsConstructor
 @Getter
 public class BookResponse {
-    public Long id;
-    public String title;
-    public String author;
-    public String genre;
-    public int publicationYear;
-    public boolean available;
-    public boolean borrowedStatus;
+    private final Long id;
+    private final String title;
+    private final String author;
+    private final String genre;
+    private final int publicationYear;
+    private final boolean available;
+    private final boolean borrowedStatus;
 }
